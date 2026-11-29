@@ -10,6 +10,7 @@ import { StatusBar } from 'expo-status-bar';
 
 import { getDb, getActiveSession } from './src/database';
 import { setupNotifications } from './src/utils/notify';
+import { ensureSkiProgram } from './src/data/skiProgram';
 import { ensureExerciseLibraries } from './src/data/seed';
 import AppNavigator from './src/navigation/AppNavigator';
 import type { RootStackParamList } from './src/navigation/AppNavigator';
@@ -69,6 +70,8 @@ export default function App() {
       await getDb();
       setInitState('syncing');
       await ensureExerciseLibraries();
+      // A failed import must not stop the app from starting
+      await ensureSkiProgram().catch(() => undefined);
       await setupNotifications().catch(() => undefined);
       setInitState('ready');
     } catch (err) {

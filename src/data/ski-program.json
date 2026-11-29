@@ -1,0 +1,133 @@
+{
+  "pass": [
+    {
+      "namn": "Gym – grundstyrka",
+      "övningar": [
+        {
+          "övning": "Goblet squat",
+          "set": 3,
+          "reps": 10,
+          "beskrivning": "Håll hantel framför bröstet, böj höft och knä med hela foten i golvet. Dosering: 10–12."
+        },
+        {
+          "övning": "Romanian deadlift",
+          "set": 3,
+          "reps": 10,
+          "beskrivning": "Skjut höften bakåt med lätt böjda knän, håll vikten nära benen och sträck höften. Dosering: 10–12."
+        },
+        {
+          "övning": "Hip thrust",
+          "set": 3,
+          "reps": 10,
+          "beskrivning": "Övre ryggen mot bänk, pressa höften uppåt utan att svanka. Dosering: 10–12."
+        },
+        {
+          "övning": "Stående höftabduktion i kabelmaskin",
+          "set": 3,
+          "reps": 12,
+          "beskrivning": "Fäst manschett på bortre ankeln, för benet långsamt utåt med stilla bäcken. Dosering: 12/sida."
+        },
+        {
+          "övning": "Stående tåhävningar",
+          "set": 3,
+          "reps": 15,
+          "beskrivning": "Res dig på tå, pausa och sänk hälarna långsamt. Dosering: 15."
+        },
+        {
+          "övning": "Pallof press",
+          "set": 3,
+          "reps": 12,
+          "beskrivning": "Stå sidledes mot kabel i brösthöjd. Pressa händerna framåt och håll två sekunder utan att rotera. Dosering: 12/sida."
+        }
+      ]
+    },
+    {
+      "namn": "Hemma – stabilitet och kontroll",
+      "övningar": [
+        {
+          "övning": "TRX squat",
+          "set": 3,
+          "reps": 12,
+          "beskrivning": "Håll TRX för stöd och gör kontrollerade knäböj. Dosering: 12."
+        },
+        {
+          "övning": "Glute bridge",
+          "set": 3,
+          "reps": 12,
+          "beskrivning": "Ligg på rygg med böjda knän, pressa hälar i golvet och lyft höften. Dosering: 12."
+        },
+        {
+          "övning": "Step-down",
+          "set": 3,
+          "reps": 8,
+          "beskrivning": "Stå på lågt trappsteg, sänk andra hälen mot golvet. Håll bäcken och knä stabila. Dosering: 8/sida."
+        },
+        {
+          "övning": "Stående höftabduktion med gummiband",
+          "set": 3,
+          "reps": 12,
+          "beskrivning": "För benet utåt mot bandet med stilla bäcken. Dosering: 12/sida."
+        },
+        {
+          "övning": "Hamstring curl med pilatesboll",
+          "set": 3,
+          "reps": 10,
+          "beskrivning": "Ligg på rygg med hälar på bollen, lyft höften och dra bollen mot sätet. Dosering: 10."
+        },
+        {
+          "övning": "Enbensbalans",
+          "set": 3,
+          "reps": 1,
+          "beskrivning": "Stå på ett ben med lätt böjt knä och jämnt tryck över foten. Dosering: 30 sek/sida."
+        },
+        {
+          "övning": "Short foot exercise",
+          "set": 3,
+          "reps": 10,
+          "beskrivning": "Behåll häl, stortåbas och lilltåbas i golvet. Dra framfoten mot hälen utan att kröka tårna. Håll fem sekunder. Dosering: 10."
+        }
+      ]
+    },
+    {
+      "namn": "Gym – skidspecifik styrka",
+      "övningar": [
+        {
+          "övning": "Benpress",
+          "set": 3,
+          "reps": 12,
+          "beskrivning": "Sänk vikten på tre sekunder, pressa upp med hela foten mot plattan. Dosering: 12."
+        },
+        {
+          "övning": "Split squat med stöd",
+          "set": 3,
+          "reps": 10,
+          "beskrivning": "Stå med ena foten framför den andra och sänk kroppen rakt ned med stöd. Dosering: 10/sida."
+        },
+        {
+          "övning": "Sidledes viktöverföring i skidposition",
+          "set": 3,
+          "reps": 12,
+          "beskrivning": "Stå bredare än höftbrett med böjda höfter och knän. Flytta vikten lugnt mellan benen, håll två sekunder per sida, båda fötterna i golvet. Dosering: 12/sida."
+        },
+        {
+          "övning": "Wall sit / jägarvila",
+          "set": 3,
+          "reps": 1,
+          "beskrivning": "Luta ryggen mot väggen och sjunk till tolererbar knävinkel. Håll positionen. Dosering: 30–60 sek."
+        },
+        {
+          "övning": "Sidogång med gummiband",
+          "set": 3,
+          "reps": 10,
+          "beskrivning": "Böj lätt i höft och knä och ta små kontrollerade steg åt sidan. Dosering: 10 steg/riktning."
+        },
+        {
+          "övning": "Motionscykel",
+          "set": 1,
+          "reps": 1,
+          "beskrivning": "Cykla jämnt med tolererbart motstånd. Dosering: 10 min."
+        }
+      ]
+    }
+  ]
+}

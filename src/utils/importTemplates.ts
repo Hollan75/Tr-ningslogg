@@ -78,7 +78,10 @@ export async function importTemplatesFromJson(text: string): Promise<ImportResul
           equipment: null,
           bodyPart: null,
           gifUrl: null,
-          instructions: e.instruktioner ? String(e.instruktioner) : null,
+          instructions: (() => {
+            const text = pick(e, 'instruktioner', 'beskrivning', 'instructions');
+            return text ? String(text) : null;
+          })(),
           difficulty: null,
         });
         byName.set(norm(exName), exerciseId);
