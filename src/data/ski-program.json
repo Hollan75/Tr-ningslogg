@@ -77,7 +77,7 @@
         {
           "övning": "Enbensbalans",
           "set": 3,
-          "reps": 1,
+          "sek": 30,
           "beskrivning": "Stå på ett ben med lätt böjt knä och jämnt tryck över foten. Dosering: 30 sek/sida."
         },
         {
@@ -112,7 +112,7 @@
         {
           "övning": "Wall sit / jägarvila",
           "set": 3,
-          "reps": 1,
+          "sek": 45,
           "beskrivning": "Luta ryggen mot väggen och sjunk till tolererbar knävinkel. Håll positionen. Dosering: 30–60 sek."
         },
         {
@@ -124,7 +124,7 @@
         {
           "övning": "Motionscykel",
           "set": 1,
-          "reps": 1,
+          "sek": 600,
           "beskrivning": "Cykla jämnt med tolererbart motstånd. Dosering: 10 min."
         }
       ]
